@@ -4,4 +4,6 @@
 
 [Proceso](https://github.com/RABZ49/Prototipo/wiki/Proceso)
 
+[Base de datos usada ](https://github.com/RABZ49/Prototipo/wiki/Base-de-dato-usada-para-el-prototipo.)
+
 [Codigo en phyton](https://github.com/RABZ49/Prototipo/wiki/Codigo-en-Phyton)
