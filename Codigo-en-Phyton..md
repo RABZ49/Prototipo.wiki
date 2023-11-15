@@ -1,4 +1,5 @@
-``import mysql.connector
+```
+import mysql.connector
 from prettytable import PrettyTable
 
 cnx = mysql.connector.connect(user='root', password='*********',
@@ -36,7 +37,13 @@ for (EmployeeID, FirstName, LastName) in cursor:
 print(table)
 
 
-cnx.close()``
+cnx.close()
+```
+
+
+
+
+
 
 
 
