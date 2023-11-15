@@ -1,4 +1,4 @@
-```
+```python
 import mysql.connector
 from prettytable import PrettyTable
 
