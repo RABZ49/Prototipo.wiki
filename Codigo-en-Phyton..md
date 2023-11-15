@@ -41,3 +41,7 @@ cnx.close()
 
 
 [HOME<=](https://github.com/RABZ49/Prototipo/wiki)
+
+[Proceso](https://github.com/RABZ49/Prototipo/wiki/Proceso)
+
+[Base de datos usada ](https://github.com/RABZ49/Prototipo/wiki/Base-de-dato-usada-para-el-prototipo.)
