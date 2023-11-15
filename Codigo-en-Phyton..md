@@ -37,3 +37,7 @@ print(table)
 
 
 cnx.close()
+
+
+
+[HOME<=](https://github.com/RABZ49/Prototipo/wiki)
