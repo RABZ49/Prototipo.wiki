@@ -12,6 +12,9 @@
 
 ➤[Codigo en phyton](https://github.com/RABZ49/Prototipo/wiki/3.-Codigo-en-Phyton.)
 
+➤[Acceso a archivos usados](https://github.com/RABZ49/Prototipo).
+
+
 
 
 
